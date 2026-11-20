@@ -55,6 +55,10 @@
     {
       "item": "minecraft:charcoal",
       "emc": 32
+    },
+    {
+      "item": "minecraft:redstone_block",
+      "emc": 576
     }
   ]
 }

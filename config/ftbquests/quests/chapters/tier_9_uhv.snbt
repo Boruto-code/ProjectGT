@@ -1,0 +1,12 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_9_uhv"
+	group: "050B17593F47B38F"
+	icon: "gtceu:neutronium_ingot"
+	id: "1DFCCF334703059C"
+	order_index: 9
+	quest_links: [ ]
+	quests: [ ]
+	title: "Tier 9: UHV - 平行宇宙"
+}

@@ -88,6 +88,23 @@
 			x: 0.0d
 			y: 1.5d
 		}
+		{
+			icon: "ae2:fluix_glass_cable"
+			id: "3DE73AAD7A9E9F86"
+			rewards: [{
+				count: 64
+				id: "4940BF2A5E206C42"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1868098E0BC7AA48"
+				title: "免费线缆"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
 	]
 	title: "商店"
 }

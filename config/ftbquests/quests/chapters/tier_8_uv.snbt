@@ -1,0 +1,12 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_8_uv"
+	group: "050B17593F47B38F"
+	icon: "gtceu:darmstadtium_ingot"
+	id: "569E97888105F24E"
+	order_index: 8
+	quest_links: [ ]
+	quests: [ ]
+	title: "Tier 8: UV - 终末之地"
+}
