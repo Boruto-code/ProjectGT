@@ -6,7 +6,7 @@ ItemEvents.tooltip(event => {
         text.add(2, Text.white("MAX级电路"))
     })
     event.addAdvanced("kubejs:supracausal_computer", (item, advanced, text) => {
-        text.add(1, Text.of("§7整个宇宙将为你闪烁"))
+        text.add(1, Text.of("§7宇宙将为你闪烁"))
         text.add(2, Text.white("OpV级电路"))
     })
     event.addAdvanced("kubejs:supracausal_assembly", (item, advanced, text) => {

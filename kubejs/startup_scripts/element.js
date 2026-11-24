@@ -1,10 +1,18 @@
 GTCEuStartupEvents.registry("gtceu:element", event => {
     event.create("insanitium")
-        .protons(123)
-        .neutrons(123)
+        .protons(119)
+        .neutrons(179)
         .halfLifeSeconds(-1)
         .decayTo(null)
         .symbol("Is")
+        .isIsotope(false)
+
+    event.create("inanium")
+        .protons(131)
+        .neutrons(203)
+        .halfLifeSeconds(-1)
+        .decayTo(null)
+        .symbol("Ia")
         .isIsotope(false)
 
     event.create("sunium")

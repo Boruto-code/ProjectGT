@@ -3,7 +3,6 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .fluid().ingot()
         .color(0x39d88f)
         .secondaryColor(0x398282)
-        .iconSet(GTMaterialIconSet.SHINY)
         .flags(
             GTMaterialFlags.GENERATE_PLATE,
             GTMaterialFlags.GENERATE_ROD
@@ -11,6 +10,17 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .element(GTElements.get("insanitium"))
         .cableProperties(GTValues.V[GTValues.UEV], 4, 1, false)
 
+    event.create("inanium")
+        .fluid().ingot()
+        .color(0x98121f)
+        .secondaryColor(0x6e0c16)
+        .flags(
+            GTMaterialFlags.GENERATE_PLATE,
+            GTMaterialFlags.GENERATE_ROD
+        )
+        .element(GTElements.get("inanium"))
+        .cableProperties(GTValues.V[GTValues.UXV], 4, 1, false)
+    
     event.create("sunium")
         .fluid().ingot()
         .color(0xffd54a)
