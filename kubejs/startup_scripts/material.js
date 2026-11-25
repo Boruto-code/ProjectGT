@@ -3,6 +3,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .fluid().ingot()
         .color(0x39d88f)
         .secondaryColor(0x398282)
+        .iconSet(GTMaterialIconSet.METALLIC)
         .flags(
             GTMaterialFlags.GENERATE_PLATE,
             GTMaterialFlags.GENERATE_ROD
@@ -14,6 +15,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .fluid().ingot()
         .color(0x98121f)
         .secondaryColor(0x6e0c16)
+        .iconSet(GTMaterialIconSet.METALLIC)
         .flags(
             GTMaterialFlags.GENERATE_PLATE,
             GTMaterialFlags.GENERATE_ROD
@@ -23,9 +25,8 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     
     event.create("sunium")
         .fluid().ingot()
-        .color(0xffd54a)
-        .secondaryColor(0xffffaa)
-        .iconSet(GTMaterialIconSet.SHINY)
+        .color(0xffffaa)
+        .secondaryColor(0xffffd9)
         .flags(
             GTMaterialFlags.GENERATE_PLATE,
             GTMaterialFlags.GENERATE_ROD

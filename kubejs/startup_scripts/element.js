@@ -16,7 +16,7 @@ GTCEuStartupEvents.registry("gtceu:element", event => {
         .isIsotope(false)
 
     event.create("sunium")
-        .protons(1073741824)
+        .protons(1073741823)
         .neutrons(1073741824)
         .halfLifeSeconds(-1)
         .decayTo(null)
