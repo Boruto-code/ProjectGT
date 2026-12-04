@@ -25,8 +25,9 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     
     event.create("sunium")
         .fluid().ingot()
-        .color(0xffffaa)
+        .color(0xffd54a)
         .secondaryColor(0xffffd9)
+        .iconSet(GTMaterialIconSet.SHINY)
         .flags(
             GTMaterialFlags.GENERATE_PLATE,
             GTMaterialFlags.GENERATE_ROD
